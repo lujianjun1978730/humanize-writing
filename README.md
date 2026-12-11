@@ -16,6 +16,9 @@ The bundled script uses only the Python standard library. It reports an AI-flavo
 
 ## 安装说明 / Installation
 
+**智能体一键安装 / Agent install**：把本仓库地址发给 Muse（或其他智能体），它会按仓库根目录 `AGENT-INSTALL.md` 与 `skill.json` 自动完成安装。Send this repository URL to Muse (or another agent) and it installs automatically following `AGENT-INSTALL.md` and `skill.json`.
+
+
 ### 方式一：作为 Muse 技能安装 / Option 1: Install as a Muse skill
 
 1. 下载本仓库的 ZIP 压缩包并解压。/ Download the ZIP archive of this repository and extract it.
